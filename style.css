@@ -38,6 +38,28 @@ body {
     cursor: pointer;
     transition: opacity 0.5s ease;
 }
-.cell.hidden{
+
+.cell.hidden {
     opacity: 0;
+}
+
+.login {
+    width: 350px;
+    height: 70px;
+    border-radius: 12px;
+    background-color: purple;
+    color: aliceblue;
+    border: none;
+    background-color: purple;
+    font-size: 25px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 52px;
+    transition: 2s ease;
+}
+
+.login:hover{
+    transform: scale(1.3);
 }
